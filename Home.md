@@ -17,3 +17,6 @@ Relevant How to:
 Supplies Needed:
 * Corset
 * EL Wire
+* Pineapple?
+* Pi?
+* Ubertooth?
