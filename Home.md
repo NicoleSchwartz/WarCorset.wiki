@@ -1,22 +1,13 @@
-I am trying to have collect ideas, links to items to purchase, links to relevant articles on creating a corset, with LED lights, pockets/pouches (possibly in [MOLLE](https://en.wikipedia.org/wiki/MOLLE) compatible like [tactical corsets](http://www.tacticalcorsets.com/)) to hold items.
+WarCorset - premier at DEFCON 24 (https://defcon.org/)
 
-Corset used record / detect wifi and bluetooth (other) nearby transmissions
+The war corset is the Police Box corset sewn by Mayfairemoon (http://Mayfairemoon.Com) and the hacking gear is designed by WarCollar Industries (http://warcollar.com)
 
-inspiration: wall of sheep/war driving/firesheep
+Worn by: AmazonV
 
-by applying EL wire / LED lights or other hopefully will hide the fact it is more than a fashion statement.
-
-I would need to record at hacker cons, likely at after parties and less in hallways (enough people hallway wardrive as is) when drunk hackers might be more inclined to turn on wifi or bluetooth and are drunk and less careful.
+The WarCorset project was something I was kicking around. The original idea was a corset used  war drive or wall of sheep a hacker conference. The hardware would be obscured by / hackers would be distracted by applying blinky/shiny things like EL panels. WarCollar Industries (http://warcollar.com) took the idea and ran with it, and we were able to use my police box corset by Mayfairemoon (http://Mayfairemoon.Com) as the fashion piece to hide the gear.
 
 Inspiration:
 * [War Kitteh](https://nakedsecurity.sophos.com/2014/08/12/war-kitteh-hunts-out-your-unsecured-wi-fi/)
 * War Heels (can't find link)
-
-Relevant How to:
-
-Supplies Needed:
-* Corset
-* EL Wire
-* Pineapple?
-* Pi?
-* Ubertooth?
+* Wall of Sheep
+* War Driving
